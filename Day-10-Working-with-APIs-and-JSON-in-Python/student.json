@@ -1,0 +1,10 @@
+{
+    "name": "Keerti",
+    "age": 21,
+    "qualification": "BE",
+    "skills": [
+        "Python",
+        "SQL",
+        "Java"
+    ]
+}
