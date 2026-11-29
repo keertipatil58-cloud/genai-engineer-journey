@@ -9,22 +9,25 @@ class Employee(ABC):
         print("Salary:", self.__salary)
 
     @abstractmethod
-    def calculate_bouns(self):
+    def calculate_bonus(self):
         pass
 
+
 class Developer(Employee):
-    def calculate_bouns(self):
-        print("Developer bouns:", 5000)
+    def calculate_bonus(self):
+        print("Developer bonus:", 5000)
+
 
 class Tester(Employee):
-    def calculate_bouns(self):
-        print("Tester bouns:", 3000)
+    def calculate_bonus(self):
+        print("Tester bonus:", 3000)
+
 
 developer = Developer("Keerti", 30000)
 tester = Tester("Raj", 25000)
 
 developer.show_salary()
-developer.calculate_bouns()
+developer.calculate_bonus()
 
 tester.show_salary()
-tester.calculate_bouns()
+tester.calculate_bonus()
