@@ -21,7 +21,7 @@ student = {
     "name":"Keerti",
     "age":21,
     "qualification":"BE",
-    "skills":["Pyhon", "SQL", "Java"]
+    "skills":["Python", "SQL", "Java"]
 }
 json_data = json.dumps(student)
 print(json_data)
@@ -40,3 +40,4 @@ if response.status_code == 200:
     print("City:", student["address"]["city"])
 else:
     print("Unable to fetch information")
+    
